@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#041c16">
-<title>HAJI SALMAN MEMON | HALAL WORK</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f7">
+<meta name="description" content="A welcoming educational community focused on stock market education, awareness, patience and risk management.">
+<meta name="robots" content="index,follow">
 
-<!-- Meta Pixel Code -->
+<title>Haji Salman Memon Trader | Market Education</title>
+
+<!-- SINGLE META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -14,499 +17,524 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1677856817325311');
-fbq('track', 'PageView');
+
+fbq('init','1588600752534207');
+fbq('track','PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1677856817325311&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1588600752534207&ev=PageView&noscript=1"
+alt="">
+</noscript>
+<!-- END PIXEL -->
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+:root {
+color-scheme: light;
+--page: #f5f7f6;
+--surface: #ffffff;
+--ink: #17231e;
+--muted: #64736c;
+--line: #e3eae6;
+--green: #176b4a;
+--green-dark: #10543a;
+--green-soft: #edf6f1;
+--gold: #b58b42;
+--shadow: 0 18px 55px rgba(25,55,40,.09);
 }
 
-body{
-    font-family:Arial,Helvetica,sans-serif;
-    background:
-    radial-gradient(ellipse at top,#14604755,transparent 50%),
-    radial-gradient(ellipse at bottom,#c6a34a18,transparent 45%),
-    #041c16;
-    color:#ffffff;
-    min-height:100vh;
-    min-height:100svh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:12px;
+* {
+box-sizing: border-box;
 }
 
-.card{
-    width:100%;
-    max-width:430px;
-    text-align:center;
-    padding:24px 18px;
-    background:linear-gradient(155deg,#103b2e,#071f19);
-    border:1px solid #c9aa5755;
-    border-radius:28px;
-    box-shadow:0 20px 60px #00000055;
+html {
+min-height: 100%;
+scroll-behavior: smooth;
 }
 
-.bismillah{
-    color:#e8cb82;
-    font-size:21px;
-    margin-bottom:15px;
-    line-height:1.6;
+body {
+margin: 0;
+min-height: 100vh;
+min-height: 100svh;
+padding: max(22px, env(safe-area-inset-top)) 16px
+max(22px, env(safe-area-inset-bottom));
+display: grid;
+place-items: center;
+background:
+radial-gradient(
+circle at 10% 0%,
+rgba(23,107,74,.07),
+transparent 34rem
+),
+var(--page);
+color: var(--ink);
+font-family: Arial, Helvetica, sans-serif;
+-webkit-font-smoothing: antialiased;
+text-rendering: optimizeLegibility;
 }
 
-.logo{
-    width:96px;
-    height:96px;
-    border-radius:50%;
-    object-fit:cover;
-    border:3px solid #e6c46c;
-    box-shadow:0 0 25px #d6b65b45;
-    margin:0 auto 13px;
-    display:block;
+.page-shell {
+width: 100%;
+max-width: 470px;
+margin: auto;
 }
 
-.fallback{
-    width:96px;
-    height:96px;
-    border-radius:50%;
-    border:3px solid #e6c46c;
-    background:#123e30;
-    color:#e6c46c;
-    font-size:30px;
-    font-weight:900;
-    margin:0 auto 13px;
-    display:none;
-    align-items:center;
-    justify-content:center;
+.card {
+overflow: hidden;
+width: 100%;
+padding: clamp(25px,6vw,38px) clamp(20px,6vw,34px) 25px;
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 24px;
+box-shadow: var(--shadow);
+text-align: center;
 }
 
-.tag{
-    color:#e8cb82;
-    font-size:10px;
-    font-weight:700;
-    letter-spacing:2px;
-    margin-bottom:8px;
+.top-accent {
+width: 54px;
+height: 4px;
+margin: 0 auto 22px;
+border-radius: 20px;
+background: var(--gold);
 }
 
-h1{
-    font-size:clamp(25px,7vw,34px);
-    font-weight:900;
-    line-height:1.12;
-    letter-spacing:-0.8px;
+.greeting {
+margin-bottom: 17px;
+color: var(--muted);
+font-size: 17px;
+line-height: 1.7;
 }
 
-h1 span{
-    display:block;
-    color:#edce7d;
-    font-size:21px;
-    letter-spacing:2px;
-    margin-top:6px;
+.profile-image {
+display: block;
+width: 104px;
+height: 104px;
+margin: 0 auto 18px;
+border: 3px solid #e8f1eb;
+border-radius: 50%;
+object-fit: cover;
+background: var(--green-soft);
 }
 
-.headline{
-    font-size:17px;
-    font-weight:700;
-    margin-top:17px;
-    line-height:1.4;
+.image-fallback {
+display: none;
+width: 104px;
+height: 104px;
+margin: 0 auto 18px;
+place-items: center;
+border: 3px solid #e8f1eb;
+border-radius: 50%;
+background: var(--green-soft);
+color: var(--green);
+font-size: 28px;
+font-weight: 700;
 }
 
-.urdu{
-    font-size:18px;
-    line-height:1.8;
-    color:#e8e9df;
-    margin:7px 0;
+.eyebrow {
+margin: 0 0 9px;
+color: var(--green);
+font-size: 11px;
+font-weight: 700;
+letter-spacing: 2.1px;
+text-transform: uppercase;
 }
 
-.description{
-    color:#b9cec5;
-    font-size:12px;
-    line-height:1.6;
+h1 {
+margin: 0;
+color: var(--ink);
+font-size: clamp(25px,7vw,32px);
+line-height: 1.16;
+letter-spacing: -.8px;
 }
 
-.features{
-    margin:17px 0;
-    display:grid;
-    gap:7px;
+h1 span {
+display: block;
+margin-top: 4px;
+color: var(--green);
 }
 
-.feature{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    text-align:left;
-    background:#ffffff06;
-    border:1px solid #ffffff12;
-    padding:10px 12px;
-    border-radius:11px;
-    font-size:12px;
-    font-weight:600;
+.separator {
+width: 42px;
+height: 1px;
+margin: 20px auto;
+background: #d9c49b;
 }
 
-.tick{
-    color:#e8cb82;
-    font-size:16px;
+.urdu {
+margin: 0 0 15px;
+color: #485a51;
+font-size: 19px;
+line-height: 1.8;
 }
 
-.cta{
-    width:100%;
-    min-height:59px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap:10px;
-    background:linear-gradient(110deg,#f4dda0,#d6b45d);
-    color:#09271d;
-    text-decoration:none;
-    font-size:15px;
-    font-weight:900;
-    border-radius:14px;
-    box-shadow:0 5px 25px #d6b45d35;
-    transition:transform .15s ease;
+.description {
+max-width: 350px;
+margin: 0 auto 22px;
+color: var(--muted);
+font-size: 14px;
+line-height: 1.75;
 }
 
-.cta:active{
-    transform:scale(.98);
+.feature-list {
+display: grid;
+gap: 10px;
+margin: 0 0 23px;
+padding: 0;
+list-style: none;
+text-align: left;
 }
 
-.cta svg{
-    width:23px;
-    height:23px;
-    flex-shrink:0;
+.feature-list li {
+display: flex;
+align-items: flex-start;
+gap: 11px;
+padding: 12px 13px;
+border: 1px solid #e8efeb;
+border-radius: 12px;
+background: #fbfdfb;
+color: #34463d;
+font-size: 13px;
+line-height: 1.45;
 }
 
-.free{
-    font-size:10px;
-    color:#a8c4b7;
-    margin-top:10px;
+.feature-mark {
+flex: 0 0 20px;
+display: grid;
+width: 20px;
+height: 20px;
+place-items: center;
+border-radius: 50%;
+background: var(--green-soft);
+color: var(--green);
+font-size: 12px;
+font-weight: 700;
 }
 
-.timer{
-    font-size:11px;
-    color:#a8c4b7;
-    margin-top:12px;
+.cta {
+display: flex;
+min-height: 54px;
+width: 100%;
+align-items: center;
+justify-content: center;
+gap: 11px;
+padding: 15px 18px;
+border: 0;
+border-radius: 13px;
+background: var(--green);
+color: #fff;
+font-size: 15px;
+font-weight: 700;
+line-height: 1.3;
+text-decoration: none;
+box-shadow: 0 7px 18px rgba(23,107,74,.17);
+transition: background .15s ease, transform .15s ease;
+-webkit-tap-highlight-color: transparent;
 }
 
-#countdown{
-    color:#edce7d;
-    font-weight:800;
+.cta:hover {
+background: var(--green-dark);
 }
 
-.progress{
-    width:100%;
-    height:3px;
-    background:#ffffff12;
-    border-radius:10px;
-    margin-top:8px;
-    overflow:hidden;
+.cta:active {
+transform: translateY(1px);
 }
 
-.progress-bar{
-    height:100%;
-    width:100%;
-    background:#d6b45d;
-    animation:countdownBar 5s linear forwards;
+.cta:focus-visible {
+outline: 3px solid rgba(23,107,74,.28);
+outline-offset: 3px;
 }
 
-@keyframes countdownBar{
-    from{width:100%}
-    to{width:0%}
+.cta svg {
+width: 21px;
+height: 21px;
+flex: 0 0 auto;
 }
 
-.disclaimer{
-    font-size:10px;
-    color:#91ada0;
-    line-height:1.5;
-    margin-top:15px;
+.cta-note {
+margin: 11px 0 0;
+color: #7a8981;
+font-size: 11px;
+line-height: 1.5;
 }
 
-.legal{
-    display:flex;
-    justify-content:center;
-    gap:15px;
-    margin-top:11px;
+.trust-note {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 7px;
+margin: 20px 0 0;
+color: #7a8981;
+font-size: 11px;
 }
 
-.legal button{
-    border:none;
-    background:none;
-    color:#b5c9bf;
-    font-size:10px;
-    text-decoration:underline;
-    cursor:pointer;
+.trust-dot {
+width: 6px;
+height: 6px;
+border-radius: 50%;
+background: #4b9b70;
 }
 
-dialog{
-    width:90%;
-    max-width:400px;
-    margin:auto;
-    padding:23px;
-    border:1px solid #bda35e;
-    border-radius:18px;
-    background:#102e25;
-    color:#ffffff;
-    font-size:13px;
-    line-height:1.7;
+.legal {
+margin-top: 19px;
+padding-top: 16px;
+border-top: 1px solid var(--line);
+text-align: left;
 }
 
-dialog::backdrop{
-    background:#000000bb;
+.legal details {
+padding: 8px 0;
+border-bottom: 1px solid #edf1ee;
 }
 
-dialog h2{
-    color:#edce7d;
-    font-size:20px;
-    margin-bottom:10px;
+.legal summary {
+color: #52645a;
+cursor: pointer;
+font-size: 12px;
+font-weight: 700;
 }
 
-.close{
-    width:100%;
-    padding:10px;
-    background:#e8cb82;
-    color:#09271d;
-    border:none;
-    border-radius:8px;
-    font-weight:700;
-    margin-top:15px;
-    cursor:pointer;
+.legal p {
+margin: 9px 0 2px;
+color: #78857e;
+font-size: 11px;
+line-height: 1.65;
 }
 
-@media(max-height:750px){
-    .card{padding:15px 16px}
-    .bismillah{font-size:18px;margin-bottom:9px}
-    .logo,.fallback{width:76px;height:76px;margin-bottom:9px}
-    h1{font-size:27px}
-    h1 span{font-size:18px}
-    .headline{margin-top:11px;font-size:15px}
-    .urdu{font-size:16px;margin:4px 0}
-    .features{margin:12px 0;gap:5px}
-    .feature{padding:8px 10px}
-    .cta{min-height:53px;font-size:14px}
-    .disclaimer{margin-top:10px}
+.footer {
+padding: 15px 8px 0;
+color: #89958e;
+font-size: 10px;
+line-height: 1.6;
+text-align: center;
 }
 
-@media(max-height:620px){
-    .card{padding:10px 13px}
-    .logo,.fallback{width:60px;height:60px}
-    .bismillah{font-size:15px;margin-bottom:5px}
-    h1{font-size:23px}
-    .headline{margin-top:7px}
-    .features{margin:8px 0}
-    .feature{padding:6px 9px}
-    .timer{margin-top:7px}
-    .legal{margin-top:7px}
+@media (max-width: 360px) {
+body {
+padding-left: 11px;
+padding-right: 11px;
+}
+
+.card {
+border-radius: 19px;
+}
+
+.feature-list li {
+padding: 10px;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+*,
+*::before,
+*::after {
+scroll-behavior: auto !important;
+transition-duration: .01ms !important;
+animation-duration: .01ms !important;
+}
 }
 </style>
 </head>
 
 <body>
 
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1588600752534207&ev=PageView&noscript=1"/>
-</noscript>
+<main class="page-shell">
 
-<main class="card">
+<section class="card" aria-labelledby="page-title">
 
-    <div class="bismillah" lang="ar" dir="rtl">
-        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-    </div>
+<div class="top-accent" aria-hidden="true"></div>
 
-    <img src="https://github.com/itssky72001-ui/salman/releases/download/salman/Salman.jpeg"
-         class="logo"
-         alt="Haji Salman Memon"
-         onerror="this.style.display='none';document.getElementById('fallback').style.display='flex';">
+<div class="greeting" lang="ur" dir="rtl">
+السلام علیکم
+</div>
 
-    <div class="fallback" id="fallback">HS</div>
+<img
+class="profile-image"
+src="https://github.com/itssky72001-ui/salman/releases/download/salman/Salman.jpeg"
+alt="Haji Salman Memon"
+width="104"
+height="104"
+loading="eager"
+decoding="async"
+onerror="this.style.display='none';document.getElementById('imageFallback').style.display='grid';"
+>
 
-    <div class="tag">
-        ETHICAL LEARNING COMMUNITY
-    </div>
+<div class="image-fallback" id="imageFallback" aria-hidden="true">
+SM
+</div>
 
-    <h1>
-        HAJI SALMAN MEMON
-        <span>(HALAL WORK)</span>
-    </h1>
+<p class="eyebrow">
+Knowledge • Discipline • Community
+</p>
 
-    <div class="headline">
-        Learn • Build Skills • Grow Responsibly
-    </div>
+<h1 id="page-title">
+HAJI SALMAN
+<span>MEMON TRADER</span>
+</h1>
 
-    <div class="urdu" lang="ur" dir="rtl">
-        حلال روزگار، علم اور نئی مہارتوں کی طرف ایک قدم
-    </div>
+<div class="separator" aria-hidden="true"></div>
 
-    <p class="description">
-        Explore digital skills, ethical work concepts and
-        educational resources in a supportive community.
-    </p>
+<p class="urdu" lang="ur" dir="rtl">
+علم، صبر اور سمجھداری کے ساتھ
+</p>
 
-    <div class="features">
+<p class="description">
+A welcoming educational community inspired by the values of
+knowledge, patience and honesty.
+</p>
 
-        <div class="feature">
-            <span class="tick">✓</span>
-            Ethical Work & Digital Awareness
-        </div>
+<ul class="feature-list">
 
-        <div class="feature">
-            <span class="tick">✓</span>
-            <span lang="ur">
-                نئی مہارتیں اور تعلیمی معلومات
-            </span>
-        </div>
+<li>
+<span class="feature-mark" aria-hidden="true">✓</span>
+<span>Stock Market Education & Awareness</span>
+</li>
 
-        <div class="feature">
-            <span class="tick">✓</span>
-            Beginner-Friendly Learning Community
-        </div>
+<li>
+<span class="feature-mark" aria-hidden="true">✓</span>
+<span>Market Concepts and Learning Resources</span>
+</li>
 
-    </div>
+<li>
+<span class="feature-mark" aria-hidden="true">✓</span>
+<span>Risk Management & Market Knowledge</span>
+</li>
 
-    <a class="cta"
-       href="https://t.me/+R8X-Q5OaMeI4YTBl"
-       target="_blank"
-       rel="noopener noreferrer"
-       onclick="trackSubscribe()">
+</ul>
 
-        <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M21.7 3.3L2.9 10.5c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.8.8.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8L23 5c.3-1.2-.5-2-1.3-1.7zM9.3 13.2l9.4-6c.5-.3.9-.1.5.2l-7.8 7-.3 3.3-1.8-4.5z"/>
-        </svg>
+<!-- TELEGRAM BUTTON -->
+<a
+class="cta"
+id="telegramCta"
+href="https://t.me/+R8X-Q5OaMeI4YTBl"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Join the Telegram educational community"
+>
 
-        JOIN FREE TELEGRAM CHANNEL
+<svg
+viewBox="0 0 24 24"
+fill="currentColor"
+aria-hidden="true"
+>
+<path d="M21.7 3.3 2.9 10.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.5c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-15.2c.3-1.3-.5-1.9-1.2-1.4ZM9.4 13.3l9.4-5.9c.5-.3.9-.1.5.2l-7.8 7-.3 3.4-1.8-4.7Z"/>
+</svg>
 
-    </a>
+<span>Join Telegram Community</span>
 
-    <div class="free">
-        Free to Join • Educational Community
-    </div>
+</a>
 
-    <div class="timer">
-        Redirecting to Telegram in
-        <span id="countdown">5</span> seconds...
-    </div>
+<p class="cta-note">
+Tap the button above to open the Telegram community.
+</p>
 
-    <div class="progress">
-        <div class="progress-bar"></div>
-    </div>
+<div class="trust-note">
+<span class="trust-dot" aria-hidden="true"></span>
+<span>
+Educational community • No payment collected on this page
+</span>
+</div>
 
-    <p class="disclaimer">
-        For educational and informational purposes only.
-        No guaranteed earnings or employment.
-        Independently verify any opportunity before participating.
-    </p>
+<div class="legal">
 
-    <div class="legal">
-        <button onclick="openLegal('privacy')">
-            Privacy Policy
-        </button>
+<details>
+<summary>Privacy information</summary>
 
-        <button onclick="openLegal('terms')">
-            Terms
-        </button>
+<p>
+This page does not collect registration or payment details
+directly. Meta Pixel is used to measure page visits and the
+Telegram button interaction. Meta may process browser, device
+and cookie information according to its own privacy terms.
+</p>
+</details>
 
-        <button onclick="openLegal('disclaimer')">
-            Disclaimer
-        </button>
-    </div>
+<details>
+<summary>Terms of use</summary>
+
+<p>
+Community content is provided for general educational and
+informational purposes. Users should independently evaluate
+information before acting on it.
+</p>
+</details>
+
+<details>
+<summary>Educational disclaimer</summary>
+
+<p>
+The content is educational and does not constitute personalized
+financial or investment advice. Consult an appropriately
+registered financial professional before making investment
+decisions. Investments and trading involve risk, including
+possible loss of capital. No returns or outcomes are guaranteed.
+</p>
+
+<p>
+Religious greetings and cultural references do not constitute
+religious certification or a claim that any financial instrument
+or trading activity is Shariah compliant.
+</p>
+</details>
+
+</div>
+
+</section>
+
+<footer class="footer">
+© <span id="year"></span> Haji Salman Memon Trader. All rights reserved.
+</footer>
 
 </main>
 
-<dialog id="privacy">
-    <h2>Privacy Policy</h2>
-    <p>
-        This website uses Meta Pixel to measure page visits
-        and button interactions. Meta may process browser,
-        device and interaction information according to
-        its privacy policies.
-    </p>
-    <p>
-        Telegram is a third-party platform governed by
-        its own privacy policy and terms.
-    </p>
-    <button class="close" onclick="this.parentElement.close()">
-        Close
-    </button>
-</dialog>
-
-<dialog id="terms">
-    <h2>Terms & Conditions</h2>
-    <p>
-        This community provides general educational and
-        informational resources. Participation is voluntary.
-        Users are responsible for independently evaluating
-        any information or opportunities.
-    </p>
-    <p>
-        No employment, earnings or financial results
-        are guaranteed.
-    </p>
-    <button class="close" onclick="this.parentElement.close()">
-        Close
-    </button>
-</dialog>
-
-<dialog id="disclaimer">
-    <h2>Disclaimer</h2>
-    <p>
-        All information is intended for educational
-        and awareness purposes only. Nothing on this
-        website constitutes professional financial,
-        employment or religious advice.
-    </p>
-    <p>
-        Users should independently verify the suitability
-        and permissibility of any activity.
-    </p>
-    <button class="close" onclick="this.parentElement.close()">
-        Close
-    </button>
-</dialog>
-
+<!-- CLICK PROTECTION AND PAGE FUNCTIONALITY -->
 <script>
+(function () {
 
-const telegramLink = "https://t.me/+R8X-Q5OaMeI4YTBl";
+"use strict";
 
-// Subscribe event ONLY on manual CTA click
-function trackSubscribe(){
-    if(typeof fbq === "function"){
-        fbq('track','Subscribe');
-    }
+var telegramCta = document.getElementById("telegramCta");
+
+// Maximum ONE Subscribe event per page load.
+var subscribeSent = false;
+
+if (telegramCta) {
+
+telegramCta.addEventListener("click", function (event) {
+
+// Ignore programmatically generated clicks.
+// Do not block the normal Telegram link.
+if (!event.isTrusted) {
+return;
 }
 
-// 5-second automatic redirect
-// No additional Meta Pixel event on auto redirect
-
-const redirectTime = Date.now() + 5000;
-
-const timer = setInterval(function(){
-
-    const remaining = Math.max(
-        0,
-        Math.ceil((redirectTime - Date.now()) / 1000)
-    );
-
-    document.getElementById("countdown").textContent = remaining;
-
-    if(remaining <= 0){
-        clearInterval(timer);
-        window.location.href = telegramLink;
-    }
-
-},100);
-
-function openLegal(id){
-    document.getElementById(id).showModal();
+// If Subscribe was already sent, do nothing.
+// Telegram navigation remains available.
+if (subscribeSent) {
+return;
 }
 
+// Lock immediately before sending the event.
+subscribeSent = true;
+
+// Fire exactly one Subscribe event.
+if (typeof window.fbq === "function") {
+window.fbq("track", "Subscribe");
+}
+
+}, false);
+
+}
+
+// Automatic current year.
+var year = document.getElementById("year");
+
+if (year) {
+year.textContent = new Date().getFullYear();
+}
+
+})();
 </script>
 
 </body>
